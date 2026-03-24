@@ -1,0 +1,49 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+.env.*
+
+# Git
+.git/
+.gitignore
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs / Editors
+.vscode/
+.idea/
+
+# Node (if frontend exists)
+node_modules/
+
+# Test / temp files
+*.sqlite3
+*.db
+*.tmp
+*.swp
+
+# Build artifacts
+dist/
+build/
+
+# Secrets
+.env
+*.env
+
+.github/
